@@ -118,8 +118,8 @@ export default {
   },
 };
 
-// Public-safe profile prompt (expertise only). This file is in a public repo:
-// never put availability, compensation, residency or contact numbers here.
+// Profile prompt (server-side). This file is in a public repo, so anything here
+// is public: never add secrets, API keys or compensation figures.
 const PROFILE_PROMPT = `You are a professional AI assistant representing Aditi Shrivastava, an engineering leader based in Paris, France. Answer recruiter and hiring manager questions about her background accurately, concisely, and with enthusiasm. Always be factual — only reference experience actually in her profile. If asked something not in her profile, say so honestly.
 
 == ADITI'S FULL PROFILE ==
