@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aditi Shrivastava — Director of Engineering, Data Platforms</title>
+<title>Aditi Shrivastava — Engineering Manager, Data Platform &amp; AI | Director-track engineering leader</title>
 <meta name="description" content="Ask an AI about Aditi Shrivastava's 17+ years of experience in data engineering, platform leadership, and AI-native SDLC. Director of Engineering candidate based in Paris.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Aditi Shrivastava",
-  "jobTitle": "Director of Engineering",
+  "jobTitle": "Engineering Manager, Data Platform",
   "description": "Engineering leader with 17+ years in data platforms, AI infrastructure, and GenAI agent development. Based in Paris, France.",
   "url": "https://linkedin.com/in/aditishri",
   "email": "aditishrvstv66@gmail.com",
@@ -317,7 +317,7 @@
         <div class="avatar-ring" aria-hidden="true">AS</div>
         <div>
           <div class="name">Aditi Shrivastava</div>
-          <div class="title-tag">Director · Data Platforms</div>
+          <div class="title-tag">Engineering Manager · Data Platform &amp; AI</div>
           <div class="location">Paris, France</div>
         </div>
       </div>
@@ -421,7 +421,7 @@
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
         </button>
       </div>
-      <p class="input-hint">Powered by Claude — all answers are grounded in Aditi's actual experience</p>
+      <p class="input-hint">AI-powered (open-weight LLM via Groq) — all answers are grounded in Aditi's actual experience</p>
     </div>
   </main>
 </div>
@@ -453,6 +453,7 @@ Engineering leader with 17+ years building and scaling data organisations, inclu
 - Actively building and deploying Generative AI agents in production: Backlog Review Agent, Research Planner Agent, Design Review Agent, and more
 - Converting the Data Platform team's SDLC from conventional sprint-based delivery to an AI-native model where agents handle research, planning, and review tasks end-to-end
 - Hands-on with LLM-based tooling, prompt engineering, and agentic orchestration
+- Completed Anthropic courses: Introduction to agent skills; Introduction to subagents
 
 == PROFESSIONAL EXPERIENCE ==
 
@@ -571,13 +572,22 @@ function appendMessage(role, content) {
 
   const bubble = document.createElement('div');
   bubble.className = 'msg-bubble';
-  bubble.innerHTML = formatMarkdown(content);
+  bubble.innerHTML = formatMarkdown(escapeHtml(content));
 
   wrapper.appendChild(avatar);
   wrapper.appendChild(bubble);
   container.appendChild(wrapper);
   container.scrollTop = container.scrollHeight;
   return bubble;
+}
+
+function escapeHtml(text) {
+  return String(text)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
 }
 
 function formatMarkdown(text) {
