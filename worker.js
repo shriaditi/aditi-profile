@@ -156,6 +156,7 @@ Engineering leader with 17 years building and scaling data organisations, includ
 - Builds and deploys Generative AI agents into the team's own engineering workflow (agent-assisted): Backlog Review Agent, Research Planner Agent, Design Review Agent, and more
 - Moving the Data Platform team's SDLC from conventional sprint-based delivery to an AI-native model with agent-assisted research, planning, and review
 - Hands-on with LLM-based tooling, prompt engineering, and agentic orchestration
+- Databricks Generative AI Fundamentals accreditation (November 2026)
 - Completed Anthropic courses: Introduction to agent skills; Introduction to subagents
 
 == PROFESSIONAL EXPERIENCE ==
