@@ -3,18 +3,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aditi Shrivastava — Engineering Manager, Data Platform &amp; AI | Director-track engineering leader</title>
-<meta name="description" content="Ask an AI about Aditi Shrivastava's 17+ years of experience in data engineering, platform leadership, and AI-native SDLC. Director of Engineering candidate based in Paris.">
+<title>Aditi Shrivastava — Engineering Manager, Data Platform | Data &amp; AI Platforms, Paris</title>
+<meta name="description" content="Aditi Shrivastava: Engineering Manager, Data Platform, Paris. 17 years from ETL to lakehouse (Databricks, Azure, Kafka/CDC) and GenAI agents in the SDLC. Open to engineering and product leadership roles in data &amp; AI.">
+<link rel="canonical" href="https://shriaditi.github.io/aditi-profile/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230F1D35' stroke='%230A8F7C' stroke-width='4'/%3E%3Ctext x='32' y='41' font-family='sans-serif' font-size='24' fill='%2312B09A' text-anchor='middle'%3EAS%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0F1D35">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Aditi Shrivastava — Engineering Manager, Data Platform">
+<meta property="og:description" content="Data &amp; AI platform engineering leader in Paris. 17 years from ETL to lakehouse; building GenAI agents into the SDLC. Ask her AI profile assistant.">
+<meta property="og:url" content="https://shriaditi.github.io/aditi-profile/">
+<meta property="og:site_name" content="Aditi Shrivastava">
+<meta property="og:locale" content="en_GB">
+<meta property="profile:first_name" content="Aditi">
+<meta property="profile:last_name" content="Shrivastava">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Aditi Shrivastava — Engineering Manager, Data Platform">
+<meta name="twitter:description" content="Data &amp; AI platform engineering leader in Paris. 17 years from ETL to lakehouse; building GenAI agents into the SDLC.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Aditi Shrivastava",
   "jobTitle": "Engineering Manager, Data Platform",
-  "description": "Engineering leader with 17+ years in data platforms, AI infrastructure, and GenAI agent development. Based in Paris, France.",
-  "url": "https://linkedin.com/in/aditishri",
-  "email": "aditishrvstv66@gmail.com",
-  "telephone": "+33769389871",
+  "worksFor": {"@type": "Organization", "name": "Shift Technology"},
+  "description": "Engineering leader with 17 years in data platforms, AI infrastructure, and GenAI agent development. Based in Paris, France.",
+  "url": "https://shriaditi.github.io/aditi-profile/",
+  "sameAs": ["https://www.linkedin.com/in/aditishri/", "https://github.com/shriaditi"],
   "address": {"@type": "PostalAddress", "addressLocality": "Paris", "addressCountry": "FR"},
   "knowsAbout": ["Data Platform Engineering","Databricks","Apache Kafka","Azure","Terraform","GenAI Agents","LLM Orchestration","AI-native SDLC","ETL","Data Governance","Snowflake","Engineering Management","Team Leadership"]
 }
@@ -109,6 +123,7 @@
     text-transform: uppercase;
     color: var(--text-dim);
     margin-bottom: 0.65rem;
+    font-weight: 400;
   }
 
   .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
@@ -161,7 +176,7 @@
     flex-shrink: 0;
   }
 
-  .chat-header h1 {
+  .chat-header h2 {
     font-size: 15px; font-weight: 500;
     color: var(--text);
     display: flex; align-items: center; gap: 8px;
@@ -294,11 +309,29 @@
   .intro-card .greeting { font-size: 13px; font-weight: 500; color: var(--teal-light); margin-bottom: 6px; }
   .intro-card p { font-size: 13px; color: var(--text-dim); line-height: 1.6; }
 
+  /* ─── Static summary + skip link ─── */
+  .summary { font-size: 13px; color: var(--text); line-height: 1.55; }
+  .skip-link {
+    position: absolute; left: -9999px; top: 0;
+    background: var(--teal); color: #fff; padding: 8px 12px; border-radius: 0 0 6px 0; z-index: 10;
+  }
+  .skip-link:focus { left: 0; }
+  .mobile-jump { display: none; }
+
   /* ─── Responsive ─── */
+  /* Mobile: the profile summary stacks above the chat instead of being hidden,
+     so a recruiter on a phone sees who Aditi is in the first screen. */
   @media (max-width: 768px) {
-    .page { grid-template-columns: 1fr; }
-    .sidebar { display: none; }
+    .page { display: block; }
+    .sidebar { position: static; height: auto; overflow: visible; padding: 1.5rem 1rem; gap: 1.25rem; border-right: none; border-bottom: 1px solid var(--border); }
+    .divider[style] { margin-top: 0 !important; }
+    .mobile-jump {
+      display: block; text-align: center; font-size: 13px; color: #fff; background: var(--teal);
+      padding: 10px 12px; border-radius: 8px; text-decoration: none;
+    }
     .main { height: 100svh; }
+    .chat-header, .messages, .input-area { padding-left: 1rem; padding-right: 1rem; }
+    .suggestions { padding: 0 1rem 1rem; }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -307,6 +340,7 @@
 </style>
 </head>
 <body>
+<a class="skip-link" href="#input">Skip to the profile assistant</a>
 
 <div class="page">
 
@@ -316,19 +350,21 @@
       <div style="display:flex;align-items:center;gap:14px;margin-bottom:10px">
         <div class="avatar-ring" aria-hidden="true">AS</div>
         <div>
-          <div class="name">Aditi Shrivastava</div>
-          <div class="title-tag">Engineering Manager · Data Platform &amp; AI</div>
+          <h1 class="name">Aditi Shrivastava</h1>
+          <div class="title-tag">Engineering Manager · Data Platform</div>
           <div class="location">Paris, France</div>
         </div>
       </div>
+      <p class="summary">Engineering leader for Data &amp; AI Platforms: data platforms that AI products can trust, and engineering teams that use AI to build them. Today: Databricks, Azure, Kafka/CDC and Terraform, with GenAI agents built into the team's SDLC. Leads a 15-person data platform team at Shift Technology, grown from 6. 17 years from ETL to lakehouse across banking, gaming and insurtech. Open to engineering and product leadership roles in data &amp; AI: Paris hybrid, remote in France or across the EU.</p>
+      <a class="mobile-jump" href="#input" style="margin-top:12px">Ask my AI profile assistant ↓</a>
     </div>
 
     <div class="divider"></div>
 
     <div>
-      <div class="section-label">Career highlights</div>
+      <h2 class="section-label">Career highlights</h2>
       <div class="stat-grid">
-        <div class="stat"><div class="stat-num">17+</div><div class="stat-label">Years experience</div></div>
+        <div class="stat"><div class="stat-num">17</div><div class="stat-label">Years experience</div></div>
         <div class="stat"><div class="stat-num">15</div><div class="stat-label">People managed</div></div>
         <div class="stat"><div class="stat-num">20%</div><div class="stat-label">Cost reduction led</div></div>
         <div class="stat"><div class="stat-num">30%</div><div class="stat-label">Speed improvement</div></div>
@@ -338,7 +374,7 @@
     <div class="divider"></div>
 
     <div>
-      <div class="section-label">Current stack</div>
+      <h2 class="section-label">Current stack</h2>
       <div class="skills-list">
         <span class="skill-chip hot">GenAI Agents</span>
         <span class="skill-chip hot">AI-native SDLC</span>
@@ -360,10 +396,10 @@
     <div class="divider"></div>
 
     <div>
-      <div class="section-label">Companies</div>
+      <h2 class="section-label">Companies</h2>
       <div style="display:flex;flex-direction:column;gap:6px">
         <div style="font-size:12px;color:var(--text)">Shift Technology <span style="color:var(--text-dim)">· EM, Data Platform · Paris · 2023–now</span></div>
-        <div style="font-size:12px;color:var(--text)">Ubisoft <span style="color:var(--text-dim)">· IT Manager &amp; BI Lead · Paris · 2017–2023</span></div>
+        <div style="font-size:12px;color:var(--text)">Ubisoft <span style="color:var(--text-dim)">· IT Manager &amp; BI Specialist · Paris · 2017–2023</span></div>
         <div style="font-size:12px;color:var(--text)">Wipro <span style="color:var(--text-dim)">· Tech Lead &amp; SME · UK &amp; India · 2012–2017</span></div>
         <div style="font-size:12px;color:var(--text)">Infosys <span style="color:var(--text-dim)">· ETL Developer · Bengaluru · 2009–2012</span></div>
       </div>
@@ -372,25 +408,28 @@
     <div class="divider" style="margin-top:auto"></div>
 
     <div>
-      <div class="section-label">Contact</div>
+      <h2 class="section-label">Contact</h2>
       <div class="contact-links">
         <a href="mailto:aditishrvstv66@gmail.com" class="contact-link">
-          <span class="contact-icon">✉</span> aditishrvstv66@gmail.com
+          <span class="contact-icon" aria-hidden="true">✉</span> aditishrvstv66@gmail.com
         </a>
         <a href="tel:+33769389871" class="contact-link">
-          <span class="contact-icon">📞</span> +33 7 69 38 98 71
+          <span class="contact-icon" aria-hidden="true">📞</span> +33 7 69 38 98 71
         </a>
-        <a href="https://linkedin.com/in/aditishri" target="_blank" rel="noopener" class="contact-link">
-          <span class="contact-icon">in</span> linkedin.com/in/aditishri
+        <a href="https://www.linkedin.com/in/aditishri/" target="_blank" rel="noopener me" class="contact-link">
+          <span class="contact-icon" aria-hidden="true">in</span> linkedin.com/in/aditishri
+        </a>
+        <a href="https://github.com/shriaditi" target="_blank" rel="noopener me" class="contact-link">
+          <span class="contact-icon" aria-hidden="true">&lt;/&gt;</span> github.com/shriaditi
         </a>
       </div>
     </div>
   </aside>
 
   <!-- ─── Chat ─── -->
-  <main class="main">
+  <main class="main" id="assistant">
     <div class="chat-header">
-      <h1><span class="online-dot" aria-hidden="true"></span> Ask about Aditi</h1>
+      <h2><span class="online-dot" aria-hidden="true"></span> Ask about Aditi</h2>
       <p>AI-powered Q&amp;A for recruiters — ask anything about her experience, skills, or background</p>
     </div>
 
@@ -399,7 +438,7 @@
         <div class="msg-avatar" aria-hidden="true">A</div>
         <div class="intro-card">
           <div class="greeting">Hi, I'm Aditi's profile assistant.</div>
-          <p>I can answer any questions you have about Aditi's 17+ years of experience in data engineering, platform leadership, and AI-native engineering. Ask me about specific technologies, team sizes, types of projects, or anything from her background.</p>
+          <p>I can answer any questions you have about Aditi's 17 years of experience in data engineering, platform leadership, and AI-native engineering. Ask me about specific technologies, team sizes, types of projects, or anything from her background.</p>
         </div>
       </div>
     </div>
@@ -408,7 +447,7 @@
       <button class="suggestion" onclick="ask(this)">Does she have Databricks experience?</button>
       <button class="suggestion" onclick="ask(this)">What's her biggest leadership achievement?</button>
       <button class="suggestion" onclick="ask(this)">How is she using GenAI today?</button>
-      <button class="suggestion" onclick="ask(this)">Is she open to Director-level roles?</button>
+      <button class="suggestion" onclick="ask(this)">What roles is she open to?</button>
       <button class="suggestion" onclick="ask(this)">What industries has she worked in?</button>
       <button class="suggestion" onclick="ask(this)">What data governance experience does she have?</button>
     </div>
@@ -421,7 +460,7 @@
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
         </button>
       </div>
-      <p class="input-hint">AI-powered (open-weight LLM via Groq) — all answers are grounded in Aditi's actual experience</p>
+      <p class="input-hint">AI-powered (open-weight LLM via Groq), answering from Aditi's profile. AI can make mistakes: confirm key details with Aditi.</p>
     </div>
   </main>
 </div>
