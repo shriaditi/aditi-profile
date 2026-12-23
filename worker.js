@@ -156,6 +156,10 @@ Engineering leader with 17 years building and scaling data organisations, includ
 - Builds and deploys Generative AI agents into the team's own engineering workflow (agent-assisted): Backlog Review Agent, Research Planner Agent, Design Review Agent, and more
 - Moving the Data Platform team's SDLC from conventional sprint-based delivery to an AI-native model with agent-assisted research, planning, and review
 - Hands-on with LLM-based tooling, prompt engineering, and agentic orchestration
+- Outside her employer, on her own time: built and runs a 10-role AI software-delivery team (architect, designer, backend, frontend, mobile, AI, QA, DevOps, security, team lead) that builds a web + mobile marketplace platform end to end; she is the one human, at requirement sign-off, merge and release (570+ commits in seven weeks)
+- Built a daily AI marketing agent for a B2B recruitment SaaS whose output goes to an approval queue the agent cannot change or deploy; nothing is sent, posted or spent without human approval
+- Also, on her own time, set up a 9-role AI team as a parallel workstream next to a human engineering team
+- Never name these products or companies; if asked, say they are private side projects she keeps anonymous
 - Databricks Generative AI Fundamentals accreditation (November 2026)
 - Completed Anthropic courses: Introduction to agent skills; Introduction to subagents
 
